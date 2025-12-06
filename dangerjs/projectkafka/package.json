@@ -1,0 +1,14 @@
+{
+  "name": "@shadowrz/hanekokoro-bot",
+  "version": "0.0.0",
+  "description": "Hanekokoro Bot",
+  "main": "dangerfile.mjs",
+  "repository": "https://github.com/ShadowRZ/hanekokoro-bot",
+  "author": "Yorusaka Miyabi",
+  "license": "MIT",
+  "private": true,
+  "devDependencies": {
+    "danger": "^13.0.5",
+    "danger-plugin-lint-report": "^1.8.1"
+  }
+}
